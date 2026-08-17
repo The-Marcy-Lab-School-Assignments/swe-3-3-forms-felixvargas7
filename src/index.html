@@ -3,83 +3,88 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NYC Tech Summit 2025</title>
+    <title>NYC Tech Summit 2026</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-    <body>
-      <header>
-        <h1>NYC Tech Summit 2026</h1>  
-          <p>March 15, 2026 | 9:00 AM - 5:00 PM | Manhattan Conference Center</p>
-      </header>
-        <form>
+  <body>
+    <header>
+      <h1>NYC Tech Summit 2026</h1>
+      <p>March 15, 2026 | 9:00 AM - 5:00 PM | Manhattan Conference Center</p>
+    </header>
+
+    <main>
+      <form action="https://formspree.io/f/xzepjeek" method="POST">
         <h2>Event RSVP</h2>
-          <div class="form-row">
-            <div class="form-field">
-              <label for="first-name">First Name</label>
-              <input type="text" id="first-name" name="firstName" required>
-            </div>
-            <div class="form-field">
-              <label for="last-name">Last Name</label>
-              <input type="text" id="last-name" name="lastName" required>
-            </div>
-          </div>
-          
-          <div class="form-row">
-            <div class="form-field">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-            </div>
-            <div class="form-field">
-              <label for="number-of-tickets">Number of Tickets</label>
-              <input type="number" id="number-of-tickets" name="numberOfTickets" required>
-            </div>
-          </div>
 
-          <fieldset>
-            <legend>Lunch Preference</legend>
-              <div class="radio-group">
-                <input type="radio" id="chicken" name="chicken" value="chicken" />
-                <label for="chicken">Chicken</label>
-              </div>
-              <div class="radio-group">
-                <input type="radio" id="fish" name="fish" value="fish" />
-                <label for="fish">Fish</label>
-              </div>
-              <div class="radio-group">
-                <input type="radio" id="vegetarian" name="vegetarian" value="vegetarian" />
-                <label for="vegetarian">Vegetarian</label>
-              </div>
-          </fieldset>  
-          
-          <fieldset>
-            <legend>Select Workshop Sessions (Check all that apply)</legend>
-              <div class="checkbox-field">
-                <input type="checkbox" id="backend-development" name="backend-development" value="backendDevelopment">
-                <label for="backend-development">Backend Development</label>
-              </div>
-              <div class="checkbox-field">
-                <input type="checkbox" id="frontend-development" name="frontend-development" value="frontendDevelopment">
-                <label for="frontend-development">Frontend Development</label>
-              </div>
-              <div class="checkbox-field">
-                <input type="checkbox" id="ui-ux-design" name="ui-ux-design" value="uiUxDesign">
-                <label for="ui-ux-design">UI/UX Design</label>
-              </div>
-              <div class="checkbox-field">
-                <input type="checkbox" id="cybersecurity" name="cybersecurity" value="cybersecurity">
-                <label for="cybersecurity">Cybersecurity</label>
-              </div>             
-          </fieldset>
-
+        <div class="form-row">
           <div class="form-field">
-            <label for="special-requests-or-notes">Special Requests or Notes</label>
-            <textarea id="notes" rows="4" cols="30" placeholder="Dietary restrictions, accessibility needs, questions, etc." name="notes"></textarea>
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="firstName" required>
           </div>
+          <div class="form-field">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="lastName" required>
+          </div>
+        </div>
 
-          <button type="submit">Complete RSVP</button>
-        </form>
-      <footer>
-        <p>Copyright c 2026 NYC Tech Summit</p>
-      </footer>
-    </body>
-  </html>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-field">
+            <label for="number-of-tickets">Number of Tickets</label>
+            <input type="number" id="number-of-tickets" name="numberOfTickets" min="1" max="10" value="1" required>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Lunch Preference</legend>
+          <div class="option-field">
+            <input type="radio" id="chicken" name="lunch-preference" value="chicken" />
+            <label for="chicken">Chicken</label>
+          </div>
+          <div class="option-field">
+            <input type="radio" id="fish" name="lunch-preference" value="fish" />
+            <label for="fish">Fish</label>
+          </div>
+          <div class="option-field">
+            <input type="radio" id="vegetarian" name="lunch-preference" value="vegetarian" />
+            <label for="vegetarian">Vegetarian</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Select Workshop Sessions (Check all that apply)</legend>
+          <div class="option-field">
+            <input type="checkbox" id="backend-development" name="workshops" value="backendDevelopment">
+            <label for="backend-development">Backend Development</label>
+          </div>
+          <div class="option-field">
+            <input type="checkbox" id="frontend-development" name="workshops" value="frontendDevelopment">
+            <label for="frontend-development">Frontend Development</label>
+          </div>
+          <div class="option-field">
+            <input type="checkbox" id="ui-ux-design" name="workshops" value="uiUxDesign">
+            <label for="ui-ux-design">UI/UX Design</label>
+          </div>
+          <div class="option-field">
+            <input type="checkbox" id="cybersecurity" name="workshops" value="cybersecurity">
+            <label for="cybersecurity">Cybersecurity</label>
+          </div>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="notes">Special Requests or Notes</label>
+          <textarea id="notes" name="notes" placeholder="Dietary restrictions, accessibility needs, questions, etc."></textarea>
+        </div>
+
+        <button type="submit">Complete RSVP</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Copyright &copy; 2026 NYC Tech Summit</p>
+    </footer>
+  </body>
+</html>
